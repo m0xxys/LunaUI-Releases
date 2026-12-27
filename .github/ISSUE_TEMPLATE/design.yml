@@ -1,0 +1,42 @@
+name: "Сообщить о проблеме с дизайном"
+description: "Покажите, где интерфейс мешает играть"
+title: "[UI/UX] "
+labels: ["UI/UX"]
+body:
+  - type: markdown
+    attributes:
+      value: "Не прикладывайте папку WTF, сохранения, пароли и данные учётной записи. Перед отправкой скройте личные сообщения и имена на снимках."
+  - type: input
+    id: where
+    attributes:
+      label: "Аддон, окно и проблемный элемент"
+      description: "Например, LunaBags, банк, строка поиска"
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: "Активная тема"
+      description: "Укажите название или опишите пользовательскую тему."
+    validations:
+      required: true
+  - type: input
+    id: scale
+    attributes:
+      label: "Масштаб интерфейса"
+      description: "Масштаб игры, масштаб аддона и разрешение экрана"
+    validations:
+      required: true
+  - type: textarea
+    id: screen
+    attributes:
+      label: "Скриншот"
+      description: "Вставьте изображение или ссылку. Если сделать снимок невозможно, опишите проблему."
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "Как должно выглядеть?"
+    validations:
+      required: true

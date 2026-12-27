@@ -1,0 +1,76 @@
+name: "Сообщить об ошибке"
+description: "Расскажите, когда возникает ошибка и как её повторить"
+title: "[Bug] "
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Не прикладывайте папку WTF, сохранения, пароли и данные учётной записи. Перед отправкой скройте личные сообщения и имена на снимках."
+  - type: input
+    id: addon
+    attributes:
+      label: "Аддон"
+      description: "LunaBags"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Версия аддона"
+      description: "Например, 0.1.0-alpha.13+ui.1"
+    validations:
+      required: true
+  - type: input
+    id: realm
+    attributes:
+      label: "Игровой сервер"
+      description: "Сервер и игровой мир Sirus"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Что произошло?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Как повторить ошибку?"
+      description: "Перечислите действия по порядку."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Какой результат вы ожидали?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Что получилось?"
+    validations:
+      required: true
+  - type: textarea
+    id: lua
+    attributes:
+      label: "Текст ошибки Lua"
+      description: "Скопируйте сообщение целиком, предварительно удалив личные данные."
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: "Скриншот или видео"
+      description: "Перетащите файл в поле или добавьте ссылку."
+    validations:
+      required: false
+  - type: textarea
+    id: addons
+    attributes:
+      label: "Другие аддоны"
+      description: "Какие аддоны влияют на воспроизведение?"
+    validations:
+      required: false

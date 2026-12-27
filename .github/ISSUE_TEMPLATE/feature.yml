@@ -1,0 +1,34 @@
+name: "Предложить функцию"
+description: "Опишите задачу, которую хотелось бы решить"
+title: "[Feature] "
+labels: ["Feature"]
+body:
+  - type: markdown
+    attributes:
+      value: "Не прикладывайте папку WTF, сохранения, пароли и данные учётной записи. Перед отправкой скройте личные сообщения и имена на снимках."
+  - type: input
+    id: addon
+    attributes:
+      label: "Аддон"
+      description: "LunaBags или LunaUI"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Что добавить или изменить?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Для чего это нужно?"
+      description: "Приведите пример из игры."
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Дополнительные пожелания"
+    validations:
+      required: false

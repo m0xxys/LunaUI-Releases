@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="244" viewBox="0 0 244 244" role="img" aria-label="Luna"><defs><linearGradient id="pearl" x2=".85" y2="1"><stop stop-color="#fff1e8"/><stop offset=".5" stop-color="#edb4cb"/><stop offset="1" stop-color="#ad99ea"/></linearGradient>
+<linearGradient id="ink" x2=".95" y2=".3"><stop stop-color="#101018"/><stop offset=".56" stop-color="#191521"/><stop offset="1" stop-color="#28203b"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#bc7aa3" stop-opacity=".33"/><stop offset="1" stop-color="#a478ad" stop-opacity="0"/></radialGradient></defs><circle cx="122" cy="122" r="122" fill="url(#ink)"/><g transform="translate(122 122)">
+  <path d="M38 -87A95 95 0 1 0 88 35A82 82 0 0 1 38 -87Z" fill="url(#pearl)"/>
+  <path d="M-38 -80A89 89 0 0 0 -8 89" fill="none" stroke="#fff1ea" stroke-width="1.4"/>
+  <path d="M22 -53Q26 -16 58 -12Q26 -7 22 33Q18 -7 -14 -12Q18 -16 22 -53" fill="#ffe8ea"/>
+  <path d="M67 -69Q69 -52 84 -50Q69 -48 67 -31Q65 -48 50 -50Q65 -52 67 -69" fill="#e8afd0"/>
+  <circle cx="17" cy="-71" r="3" fill="#ffe8f5"/>
+  <path d="M-109 51C-131 103 9 46 68 -7C179 -106 87 -78 85 -78" fill="none" stroke="#deabce" stroke-width="1.6"/>
+  <circle cx="-86" cy="67" r="5" fill="#ffdfd7"/>
+</g></svg>
