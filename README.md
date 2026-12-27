@@ -10,9 +10,9 @@ LunaUI объединит самостоятельные модули с общ�
 | --- | --- | --- |
 | [0.1.0-alpha.13+ui.1](https://github.com/m0xxys/LunaUI-Releases/releases/tag/LunaBags-v0.1.0-alpha.13%2Bui.1) | Sirus 3.3.5a · 30300 · RU / EN | Альфа-тестирование |
 
-**[Открыть загрузку LunaBags →](https://github.com/m0xxys/LunaUI-Releases/releases/tag/LunaBags-v0.1.0-alpha.13%2Bui.1)**  ·  [Все выпуски](https://github.com/m0xxys/LunaUI-Releases/releases)  ·  [Что изменилось](CHANGELOG.md)
+**[Скачать LunaBags · ZIP ↓](https://github.com/m0xxys/LunaUI-Releases/releases/download/LunaBags-v0.1.0-alpha.13%2Bui.1/LunaBags-0.1.0-alpha.13%2Bui.1.zip)**  ·  [Все выпуски](https://github.com/m0xxys/LunaUI-Releases/releases)  ·  [Что изменилось](CHANGELOG.md)
 
-В разделе **Assets** выберите ZIP с названием LunaBags. Архивы **Source code** содержат материалы этой страницы.
+[Описание выпуска и контрольная сумма](https://github.com/m0xxys/LunaUI-Releases/releases/tag/LunaBags-v0.1.0-alpha.13%2Bui.1) · [Установка и обновление](#установка-и-обновление)
 
 ### Что умеет аддон
 
