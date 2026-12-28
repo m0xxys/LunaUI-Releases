@@ -10,7 +10,7 @@ body:
     id: where
     attributes:
       label: "Аддон, окно и проблемный элемент"
-      description: "Например, LunaChat и строка ввода, LunaMap и панель заданий или LunaBags и поиск в банке. Скройте переписку на снимке."
+      description: "Например, LunaCraft и список реагентов, LunaChat и строка ввода, LunaMap и панель заданий или LunaBags и поиск в банке. Скройте переписку на снимке."
     validations:
       required: true
   - type: input
