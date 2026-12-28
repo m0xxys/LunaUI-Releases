@@ -10,7 +10,7 @@ body:
     id: addon
     attributes:
       label: "Аддон"
-      description: "LunaBags или LunaMap"
+      description: "LunaBags, LunaMap или LunaChat. Для чата укажите тип канала без имён и переписки."
     validations:
       required: true
   - type: input
