@@ -10,7 +10,7 @@ body:
     id: where
     attributes:
       label: "Аддон, окно и проблемный элемент"
-      description: "Например, LunaBags, банк, строка поиска"
+      description: "Например, LunaMap, карта мира, панель заданий или LunaBags, банк, строка поиска"
     validations:
       required: true
   - type: input

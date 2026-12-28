@@ -10,7 +10,7 @@ body:
     id: addon
     attributes:
       label: "Аддон"
-      description: "LunaBags"
+      description: "LunaBags или LunaMap"
     validations:
       required: true
   - type: input

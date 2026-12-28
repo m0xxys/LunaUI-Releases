@@ -10,7 +10,7 @@ body:
     id: addon
     attributes:
       label: "Аддон"
-      description: "LunaBags или LunaUI"
+      description: "LunaBags, LunaMap или LunaUI"
     validations:
       required: true
   - type: textarea
